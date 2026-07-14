@@ -46,14 +46,33 @@
     width: auto;
 }
 .btn{
-    border: none;
+    /* border: none;
     margin-top: 30px;
     height: 50px;
     width: 229px;
     font-size: 16px;
     background-color: #272727;
     color: #fff;
+    line-height: 120%; */
+
+    
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+
+    width: 229px;
+    height: 50px;
+
+    margin-top: 30px;
+
+    background-color: #272727;
+    color: #fff;
+    font-size: 16px;
     line-height: 120%;
+
+    text-decoration: none;
+    border: none;
+
 }
 .btn img{
     margin-left: 18px;
