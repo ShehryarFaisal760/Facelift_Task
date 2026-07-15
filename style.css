@@ -86,9 +86,6 @@
     
 }
 
-
-/* ================= MOBILE ================= */
-
 @media (max-width: 768px) {
 
     .hero{
@@ -101,7 +98,7 @@
         width: 100%;
         order: 1; */
         width: 100%;
-        margin-top: 30px;   /* ya 40px, Figma ke mutabiq */
+        margin-top: 30px;   
         margin-left: 0;
     }
 
